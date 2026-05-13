@@ -9,9 +9,9 @@ Every week you will attempt to fulfill these tasks:
 1. Every Monday, a new project description will be added to this repository, which you will use to create a new public repository on Github (using your account);
 2. Start developing the project to cover all requirements listed in the project description;
 3. On Thursday, I will be conducting an inspection, on site, with you, on the current code base in order to point inaccuracies and anwser any questions you might have (TIME LIMIT 1 HOUR);
-4. **DEADLINE**: 23:59 at FRIDAY. The only deliverable you will send is the github repo public link.
+4. **DEADLINE**: 23:59 at FRIDAY. The only deliverable you will send me is the github repo public link.
 
-## How the evaluationg will work?
+## How the evaluation will work?
 
 After you send me the link, I will run:
 
