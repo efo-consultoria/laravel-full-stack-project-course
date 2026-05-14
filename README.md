@@ -41,7 +41,7 @@ In case the github project link is not sent to me at the established deadline: *
 ## Guidelines
 
 - FOLLOW THE PROJECT DESCRIPTIONS
-    - If you have a question, read the project description  first. If you still have the same question 
+    - If you have a question, read the project description  first. If you still have the same question, read it again!
 - DO NOT USE YOUTUBE
     - Most of youtube videos detailing the tools we will be using become deprecated very quickly;
 - DO NOT USE AI
@@ -49,7 +49,7 @@ In case the github project link is not sent to me at the established deadline: *
 - READ THE DOCS
     - If you did not understand the use of the tools by reading the docs, erase every line of code you have written (or was written for you), read the docs AGAIN and try one more time. Repeat these steps until you have successfully reached the goal of the project;
 - EXTREME MEETINGS
-    - Cousiling with me, on site, for 1 hour, every week;
+    - Consulting with me, on site, for 1 hour, every week;
 
 ## Project baseline
 
