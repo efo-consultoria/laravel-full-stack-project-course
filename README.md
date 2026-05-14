@@ -62,3 +62,9 @@ All projects, as a basis, will be Laravel full stack projects using the followin
     1. Master and Develop branches **MUST BE** present in every project;
     2. The evaluation of the delivered project will be conducted using the Master branch;
 5. PHP 8.5.5 and Node 24.15.0 (a mise.toml file, specifying said versions, must be present in every project);
+
+## List of projects
+
+All project descriptions have 4 subsection detailing the generation requirements (and restrictions) to develop the current project. **READ WITH EXTREME CARE** and **FOLLOW THE INSTRUCTIONS**.
+
+- [First Project](/projects/first/README.md)
