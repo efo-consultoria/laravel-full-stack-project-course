@@ -20,7 +20,7 @@ git clone {the link you sent me}
 git checkout master
 ```
 
-The I will read the instructions to run the project that are listed in the **README FILE OF THE PROJECT**. 
+Then, I will read the instructions to run the project that are listed in the **README FILE OF THE PROJECT**. 
 
 So you will have to add the necessary information in the README file. You can write that either in english or portugues. Formatting (like this file) is encouraged but not required, which means you should **NOT** prioritize adding headings and pretty text in your README over adding all the features described.
 
